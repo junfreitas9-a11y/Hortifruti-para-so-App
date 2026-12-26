@@ -5,51 +5,54 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hortifruti Paraíso — Catálogo e pedidos</title>
 <meta name="description" content="Catálogo do Hortifruti Paraíso, Jardim Paraíso, São João de Meriti/RJ. Peça pelo app e retire na loja.">
-<meta name="theme-color" content="#1b7a3d">
+<meta name="theme-color" content="#07130b">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f8f1;color:#1c2b1c;padding-bottom:110px}
-header{background:#000;text-align:center}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(120% 60% at 50% 0,#12351d 0,#07130b 55%) #07130b;color:#eef7ea;padding-bottom:110px;min-height:100vh}
+header{background:#000;text-align:center;border-bottom:3px solid #2e9e44}
 header img{width:100%;max-width:520px;display:block;margin:0 auto}
 .badge{display:inline-block;background:#f5b301;color:#3a2a00;font-weight:700;font-size:.8rem;padding:.25rem .7rem;border-radius:999px;margin:.6rem 0}
-.info{background:#1b7a3d;color:#fff;padding:1rem;text-align:center}
+.info{background:linear-gradient(180deg,#0d2f1a,#0a2113);color:#eef7ea;padding:1rem;text-align:center;border-bottom:1px solid #1f4d2e}
 .info p{margin:.25rem 0}
-.info a{color:#fff;font-weight:700}
+.info strong{color:#ffd21f}
+.info a{color:#8ee63a;font-weight:700}
 .btn{display:inline-block;border:0;border-radius:12px;padding:.8rem 1.2rem;font-size:1rem;font-weight:700;cursor:pointer;text-decoration:none}
 .btn-install{background:#f5b301;color:#3a2a00;margin:.6rem auto}
-.btn-maps{background:#fff;color:#1b7a3d;margin-top:.5rem}
+.btn-maps{background:#2e9e44;color:#fff;margin-top:.5rem}
 main{max-width:720px;margin:0 auto;padding:1rem}
-#busca{width:100%;padding:.85rem 1rem;border:2px solid #cfe3c8;border-radius:12px;font-size:1rem;margin-bottom:.8rem}
+#busca{width:100%;padding:.85rem 1rem;border:2px solid #1f4d2e;border-radius:12px;font-size:1rem;margin-bottom:.8rem;background:#0f2416;color:#eef7ea}
+#busca::placeholder{color:#8fae8b}
+#busca:focus{outline:2px solid #8ee63a;border-color:#8ee63a}
 .cats{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
-.cats button{border:2px solid #1b7a3d;background:#fff;color:#1b7a3d;border-radius:999px;padding:.45rem 1rem;font-weight:700;cursor:pointer}
-.cats button.ativo{background:#1b7a3d;color:#fff}
-h2{margin:1.2rem 0 .6rem;color:#145c2e}
+.cats button{border:2px solid #2e9e44;background:#0f2416;color:#a6e22e;border-radius:999px;padding:.45rem 1rem;font-weight:700;cursor:pointer}
+.cats button.ativo{background:#2e9e44;color:#fff;border-color:#8ee63a}
+h2{margin:1.2rem 0 .6rem;color:#a6e22e}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:.8rem}
-.card{background:#fff;border:1px solid #d7e8cf;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 10px rgba(20,92,46,.08)}
-.card .foto{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#eaf4e4}
+.card{background:linear-gradient(180deg,#14301d,#0f2416);border:1px solid #245c36;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.card .foto{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#0a2113}
 .card .conteudo{padding:.75rem .8rem .85rem;display:flex;flex-direction:column;gap:.3rem;flex:1}
-.card .nome{font-weight:800;font-size:1.05rem;line-height:1.2}
-.card .preco{color:#145c2e;font-weight:900;font-size:1.4rem;line-height:1.1;letter-spacing:-.02em}
-.card .preco .un{color:#3d5a3d;font-size:.95rem;font-weight:800;letter-spacing:0}
+.card .nome{font-weight:800;font-size:1.05rem;line-height:1.2;color:#fff}
+.card .preco{color:#ffd21f;font-weight:900;font-size:1.4rem;line-height:1.1;letter-spacing:-.02em}
+.card .preco .un{color:#b9d8ae;font-size:.95rem;font-weight:800;letter-spacing:0}
 .qtd{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.45rem}
-.qtd button{width:34px;height:34px;border-radius:50%;border:0;background:#1b7a3d;color:#fff;font-size:1.15rem;font-weight:800;cursor:pointer}
-.qtd button.menos{background:#e6f0e0;color:#145c2e}
-.qtd span{min-width:1.4rem;text-align:center;font-weight:800}
-section.bloco{background:#fff;border:1px solid #e0ecda;border-radius:14px;padding:1rem;margin-top:1.4rem}
+.qtd button{width:34px;height:34px;border-radius:50%;border:0;background:#2e9e44;color:#fff;font-size:1.15rem;font-weight:800;cursor:pointer}
+.qtd button.menos{background:#1c3d27;color:#a6e22e;border:1px solid #2e9e44}
+.qtd span{min-width:1.4rem;text-align:center;font-weight:800;color:#fff}
+section.bloco{background:#0f2416;border:1px solid #245c36;border-radius:14px;padding:1rem;margin-top:1.4rem;color:#e6f2e0;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 section.bloco h2{margin-top:0}
-#qrcode{display:flex;justify-content:center;margin:.8rem 0}
-#pixcode{word-break:break-all;background:#f4f8f1;border:1px dashed #b9d3ae;border-radius:10px;padding:.7rem;font-size:.78rem;margin:.6rem 0}
-.btn-copy{background:#1b7a3d;color:#fff}
+#qrcode{display:flex;justify-content:center;margin:.8rem 0;background:#fff;padding:14px;border-radius:12px;width:fit-content;margin-left:auto;margin-right:auto}
+#pixcode{word-break:break-all;background:#07130b;border:1px dashed #2e9e44;border-radius:10px;padding:.7rem;font-size:.78rem;margin:.6rem 0;color:#cfe8c0}
+.btn-copy{background:#2e9e44;color:#fff}
 ol{margin:.5rem 0 .5rem 1.3rem;line-height:1.7}
-footer{text-align:center;color:#5a6b5a;font-size:.85rem;padding:1.6rem 1rem}
-#carrinho{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid #cfe3c8;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem;justify-content:space-between;box-shadow:0 -4px 18px rgba(0,0,0,.08)}
-#carrinho .total{font-weight:800;font-size:1.05rem}
-#carrinho .itens{color:#5a6b5a;font-size:.85rem}
+footer{text-align:center;color:#8fae8b;font-size:.85rem;padding:1.6rem 1rem}
+#carrinho{position:fixed;left:0;right:0;bottom:0;background:#0a2113;border-top:2px solid #2e9e44;padding:.7rem 1rem;display:flex;align-items:center;gap:1rem;justify-content:space-between;box-shadow:0 -6px 22px rgba(0,0,0,.55)}
+#carrinho .total{font-weight:800;font-size:1.05rem;color:#ffd21f}
+#carrinho .itens{color:#a9c4a5;font-size:.85rem}
 .btn-zap{background:#25d366;color:#06351a}
-.btn-zap:disabled{background:#c9d6c4;color:#5a6b5a;cursor:not-allowed}
+.btn-zap:disabled{background:#1c3d27;color:#7d9a7a;cursor:not-allowed}
 </style>
 </head>
 <body>
