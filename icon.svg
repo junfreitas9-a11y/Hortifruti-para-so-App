@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1b7a3d"/>
+  <path d="M256 96c14 34 8 62-14 84 44-6 92 8 118 44-40 10-86 2-112-26-4 40 8 72 36 96-52 8-104-16-124-62-18-42-4-96 36-128 22-18 44-22 60-8z" fill="#7ed957"/>
+  <path d="M196 330c44 22 96 22 140 0 10 44-12 86-52 100-46 16-96-14-104-62-3-18 4-32 16-38z" fill="#f5b301"/>
+  <text x="256" y="468" font-family="Arial, sans-serif" font-size="44" font-weight="bold" fill="#ffffff" text-anchor="middle">Hortifruti</text>
+</svg>
